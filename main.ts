@@ -1,3 +1,6 @@
+namespace SpriteKind {
+    export const BombKind = SpriteKind.create()
+}
 // SLICE WITH A BUTTON
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     if (gameEnded) {
