@@ -117,6 +117,25 @@ f 5 5 5 5 5 5 5 5 5 5 5 5 7 7 f
 . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . 
 `;
+            case "image7":
+            case "myImage5":return img`
+. . . . . . . . . . 2 5 5 . . . 
+. . . . . . . . . e 4 5 . . . . 
+. . . . . . . . e . . . . . . . 
+. . . . . . . e . . . . . . . . 
+. . . . f f f f f f f . . . . . 
+. . . f f d d f f f f f . . . . 
+. . f f d f f f f f f f f . . . 
+. . f d f f f f f f f f f . . . 
+. . f f f f f f f f f f f . . . 
+. . f f f f f f f f f f f . . . 
+. . f f f f f f f f f f f . . . 
+. . f f f f f f f f f f f . . . 
+. . f f f f f f f f f f f . . . 
+. . . f f f f f f f f f . . . . 
+. . . . f f f f f f f . . . . . 
+. . . . . . . . . . . . . . . . 
+`;
         }
         return null;
     })

@@ -55,16 +55,7 @@ function spawnFruit () {
 }
 // SPAWN BOMBS
 function spawnBomb () {
-    bomb = sprites.create(img`
-        . . . 4 4 . . 
-        . . 4 4 4 . . 
-        . f f f f f . 
-        f f f 2 f f f 
-        f f 2 2 2 f f 
-        . f f 2 f f . 
-        . . f f f . . 
-        . . . f . . . 
-        `, BombKind)
+    bomb = sprites.create(assets.image`myImage5`, BombKind)
     bomb.setPosition(randint(15, 145), 115)
     bomb.vy = -180
     bomb.vx = randint(-40, 40)
