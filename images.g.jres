@@ -1,0 +1,37 @@
+{
+    "image5": {
+        "data": "hwQQABAAAAAAAADwDwAAAAAA8F/1DwAAAABfVVX1AAAA8FURVVUPAABfFVFVVfUAAF8RVVVV9QAAXxFVVVX1AABfVVVVVfUAAF9VVVUV9QAAX1VVVVH1AADwVVVVVQ8AAABfVVX1AAAAAP939Q8AAADwd2dnDwAAAH9m9nf2AAAA8P8P/w8AAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage3"
+    },
+    "image6": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADw////AAAAAL+7y8wPAADwu7u7zPwAAL+7u7vMzA8Av7u7y8zMDwC/u7vMzMwP8L67y8zMzA8Av7zMzMzMDwDPzMzMzMwPAM/MzMzMzA8A8MzMzMz8AAAAz8zMzA8AAADw////AAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage4"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAPAAAP8PAAAAfw/wM/IAAAB/9/AjIg8AAH/37yMiDwAA8Hf+IvIAAADw7v//DwAAAPDn/zPyAAAAf3f+IyIPAAB/9+8jIg8AAPAP8CLyAAAAAAAA/w8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAAAAAP8i/wAAAADwJi/yDwAAAPAmIi/yAAAAb3YvIi8PAAB/dyMv8g8AAH93PyMvDwAA8DczP/IAAADwNz/zDwAAAAD/Mw8AAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image4": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8PAAAA8O7u7v4AAADv7v/u7g8A8O7u7u7u/gDw7v/u/u/+APDu7u7u7v4A8O7u7u7u/gDw7u7u7u7+APDu7u7u7v4A8O7u7u7u/gAA7+7u7u4PAADw7u7u/gAAAAD///8PAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage2"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8PAAAA8GZmZvYAAAD//////w8A8GZmZmZm9gDw////////APB3d3d3d/cA8P///////wDwd3d3d3f3AAD//////w8AAPB3d3f3AAAAAP///w8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage1"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
